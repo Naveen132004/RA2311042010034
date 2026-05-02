@@ -1,0 +1,6 @@
+{
+  "name": "logging-middleware",
+  "version": "1.0.0",
+  "description": "HTTP request logging middleware for Express",
+  "main": "index.js"
+}

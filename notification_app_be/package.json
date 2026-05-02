@@ -1,0 +1,9 @@
+{
+  "name": "notification-app-be",
+  "version": "1.0.0",
+  "description": "Campus Notification System - Backend Priority Logic",
+  "main": "stage1.js",
+  "scripts": {
+    "start": "node stage1.js"
+  }
+}
